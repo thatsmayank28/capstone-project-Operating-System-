@@ -1,0 +1,32 @@
+== Partition allocation: First-fit ==
++---------+------+------------+----------------+
+| Process | Size | Partition  | Internal frag. |
++---------+------+------------+----------------+
+| P0      | 212  | #1 (500)   | 288            |
+| P1      | 417  | #4 (600)   | 183            |
+| P2      | 112  | #2 (200)   | 88             |
+| P3      | 426  | NOT PLACED | -              |
++---------+------+------------+----------------+
+Placed=3  Unplaced=1  Internal fragmentation=559  Utilisation=43.6%  Free partitions total=400
+
+== Partition allocation: Best-fit ==
++---------+------+-----------+----------------+
+| Process | Size | Partition | Internal frag. |
++---------+------+-----------+----------------+
+| P0      | 212  | #3 (300)  | 88             |
+| P1      | 417  | #1 (500)  | 83             |
+| P2      | 112  | #2 (200)  | 88             |
+| P3      | 426  | #4 (600)  | 174            |
++---------+------+-----------+----------------+
+Placed=4  Unplaced=0  Internal fragmentation=433  Utilisation=68.6%  Free partitions total=100
+
+== Partition allocation: Worst-fit ==
++---------+------+------------+----------------+
+| Process | Size | Partition  | Internal frag. |
++---------+------+------------+----------------+
+| P0      | 212  | #4 (600)   | 388            |
+| P1      | 417  | #1 (500)   | 83             |
+| P2      | 112  | #3 (300)   | 188            |
+| P3      | 426  | NOT PLACED | -              |
++---------+------+------------+----------------+
+Placed=3  Unplaced=1  Internal fragmentation=659  Utilisation=43.6%  Free partitions total=300

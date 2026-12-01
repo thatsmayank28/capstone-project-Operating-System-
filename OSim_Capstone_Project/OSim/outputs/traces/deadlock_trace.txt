@@ -1,0 +1,20 @@
+== Banker's algorithm: safety check ==
++-----+-----------+-------------+------------+
+| Run | Need      | Work before | Work after |
++-----+-----------+-------------+------------+
+| P1  | [1, 2, 2] | [3, 3, 2]   | [5, 3, 2]  |
+| P3  | [0, 1, 1] | [5, 3, 2]   | [7, 4, 3]  |
+| P4  | [4, 3, 1] | [7, 4, 3]   | [7, 4, 5]  |
+| P0  | [7, 4, 3] | [7, 4, 5]   | [7, 5, 5]  |
+| P2  | [6, 0, 0] | [7, 5, 5]   | [10, 5, 7] |
++-----+-----------+-------------+------------+
+SAFE state. Safe sequence: P1 -> P3 -> P4 -> P0 -> P2
+
+P1 requests [1, 0, 2]: GRANTED - granting leaves the system in a safe state
+   safe sequence: P1 -> P3 -> P4 -> P0 -> P2
+P4 requests [3, 3, 0]: DENIED - granting would leave the system in an UNSAFE state
+P0 requests [7, 4, 3]: DENIED - resources not available - process must wait
+P2 requests [7, 0, 0]: DENIED - request exceeds the process's declared maximum claim
+
+== Deadlock detection ==
+DEADLOCK among: P1, P2, P3, P4

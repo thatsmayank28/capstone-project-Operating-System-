@@ -1,0 +1,35 @@
+== Disk scheduling: FCFS ==
+Head start : 53
+Service    : 98 183 37 122 14 124 65 67
+Head path  : 53 -> 98 -> 183 -> 37 -> 122 -> 14 -> 124 -> 65 -> 67
+Total head movement = 640 cylinders  (avg seek 80.00)
+
+== Disk scheduling: SSTF ==
+Head start : 53
+Service    : 65 67 37 14 98 122 124 183
+Head path  : 53 -> 65 -> 67 -> 37 -> 14 -> 98 -> 122 -> 124 -> 183
+Total head movement = 236 cylinders  (avg seek 29.50)
+
+== Disk scheduling: SCAN ==
+Head start : 53
+Service    : 65 67 98 122 124 183 37 14
+Head path  : 53 -> 65 -> 67 -> 98 -> 122 -> 124 -> 183 -> 199 -> 37 -> 14
+Total head movement = 331 cylinders  (avg seek 41.38)
+
+== Disk scheduling: C-SCAN ==
+Head start : 53
+Service    : 65 67 98 122 124 183 14 37
+Head path  : 53 -> 65 -> 67 -> 98 -> 122 -> 124 -> 183 -> 199 -> 0 -> 14 -> 37
+Total head movement = 382 cylinders  (avg seek 47.75)
+
+== Disk scheduling: LOOK ==
+Head start : 53
+Service    : 65 67 98 122 124 183 37 14
+Head path  : 53 -> 65 -> 67 -> 98 -> 122 -> 124 -> 183 -> 37 -> 14
+Total head movement = 299 cylinders  (avg seek 37.38)
+
+== Disk scheduling: C-LOOK ==
+Head start : 53
+Service    : 65 67 98 122 124 183 14 37
+Head path  : 53 -> 65 -> 67 -> 98 -> 122 -> 124 -> 183 -> 14 -> 37
+Total head movement = 322 cylinders  (avg seek 40.25)

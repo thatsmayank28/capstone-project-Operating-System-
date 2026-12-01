@@ -1,0 +1,11 @@
+total_entries=50
+INFO_count=44
+WARNING_count=5
+ERROR_count=1
+--- entries per module ---
+module_analysis=2
+module_osim=48
+--- last 3 errors/warnings ---
+2026-12-01 04:08:44,639 | WARNING | osim | invalid process entry 'A 0 -4 1': A: burst must be > 0
+2026-12-01 04:08:44,639 | WARNING | osim | invalid process entry 'B 0 3 x': B.priority must be an integer, got 'x'
+2026-12-01 04:08:46,700 | ERROR | osim | dataset rejected (no_such_file.json): dataset file not found: no_such_file.json

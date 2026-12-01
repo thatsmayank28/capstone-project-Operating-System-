@@ -1,0 +1,50 @@
+2026-12-01 04:08:42,364 | INFO | osim | dataset loaded: /home/claude/OSim/data/sample_input.json
+2026-12-01 04:08:42,364 | INFO | osim | auto run started
+2026-12-01 04:08:44,024 | INFO | analysis | analysis complete: tables and charts written to /home/claude/OSim/outputs
+2026-12-01 04:08:44,038 | INFO | osim | auto run finished
+2026-12-01 04:08:44,208 | INFO | osim | dataset loaded: /home/claude/OSim/data/sample_input.json
+2026-12-01 04:08:44,208 | INFO | osim | interactive session started
+2026-12-01 04:08:44,209 | INFO | osim | interactive session ended normally
+2026-12-01 04:08:44,275 | INFO | osim | dataset loaded: /home/claude/OSim/data/sample_input.json
+2026-12-01 04:08:44,275 | INFO | osim | interactive session started
+2026-12-01 04:08:44,275 | INFO | osim | cpu scheduling run: FCFS,SJF,SRTF,RR(q=4),Priority on 5 processes
+2026-12-01 04:08:44,276 | INFO | osim | interactive session ended normally
+2026-12-01 04:08:44,353 | INFO | osim | dataset loaded: /home/claude/OSim/data/sample_input.json
+2026-12-01 04:08:44,353 | INFO | osim | interactive session started
+2026-12-01 04:08:44,353 | INFO | osim | page replacement run: LRU, 20 refs, 3 frames
+2026-12-01 04:08:44,353 | INFO | osim | interactive session ended normally
+2026-12-01 04:08:44,421 | INFO | osim | dataset loaded: /home/claude/OSim/data/sample_input.json
+2026-12-01 04:08:44,421 | INFO | osim | interactive session started
+2026-12-01 04:08:44,422 | INFO | osim | partition allocation run: 5 partitions, 4 processes
+2026-12-01 04:08:44,422 | INFO | osim | interactive session ended normally
+2026-12-01 04:08:44,497 | INFO | osim | dataset loaded: /home/claude/OSim/data/sample_input.json
+2026-12-01 04:08:44,497 | INFO | osim | interactive session started
+2026-12-01 04:08:44,497 | INFO | osim | banker safety check run
+2026-12-01 04:08:44,497 | INFO | osim | 4 dataset requests evaluated
+2026-12-01 04:08:44,497 | INFO | osim | interactive session ended normally
+2026-12-01 04:08:44,559 | INFO | osim | dataset loaded: /home/claude/OSim/data/sample_input.json
+2026-12-01 04:08:44,560 | INFO | osim | interactive session started
+2026-12-01 04:08:44,560 | INFO | osim | disk scheduling run: 8 requests, head 53
+2026-12-01 04:08:44,560 | INFO | osim | interactive session ended normally
+2026-12-01 04:08:44,639 | INFO | osim | dataset loaded: /home/claude/OSim/data/sample_input.json
+2026-12-01 04:08:44,639 | INFO | osim | interactive session started
+2026-12-01 04:08:44,639 | WARNING | osim | invalid input 'abc': choice must be an integer, got 'abc'
+2026-12-01 04:08:44,639 | WARNING | osim | invalid input '99': enter a number between 0 and 9
+2026-12-01 04:08:44,639 | WARNING | osim | invalid process entry 'A 0 0 1': A: burst must be > 0
+2026-12-01 04:08:44,639 | WARNING | osim | invalid process entry 'A 0 -4 1': A: burst must be > 0
+2026-12-01 04:08:44,639 | WARNING | osim | invalid process entry 'B 0 3 x': B.priority must be an integer, got 'x'
+2026-12-01 04:08:44,640 | INFO | osim | cpu scheduling run: FCFS on 2 processes
+2026-12-01 04:08:44,640 | INFO | osim | interactive session ended normally
+2026-12-01 04:08:44,706 | INFO | osim | dataset loaded: /home/claude/OSim/data/sample_input.json
+2026-12-01 04:08:44,706 | INFO | osim | interactive session started
+2026-12-01 04:08:44,720 | INFO | osim | sysinfo.sh executed (12 metrics)
+2026-12-01 04:08:44,720 | INFO | osim | interactive session ended normally
+2026-12-01 04:08:44,774 | INFO | osim | dataset loaded: /home/claude/OSim/data/sample_input.json
+2026-12-01 04:08:44,774 | INFO | osim | interactive session started
+2026-12-01 04:08:44,787 | INFO | osim | log_summary.sh executed
+2026-12-01 04:08:44,787 | INFO | osim | interactive session ended normally
+2026-12-01 04:08:44,889 | INFO | osim | dataset loaded: /home/claude/OSim/data/sample_input.json
+2026-12-01 04:08:44,889 | INFO | osim | auto run started
+2026-12-01 04:08:46,542 | INFO | analysis | analysis complete: tables and charts written to /home/claude/OSim/outputs
+2026-12-01 04:08:46,556 | INFO | osim | auto run finished
+2026-12-01 04:08:46,700 | ERROR | osim | dataset rejected (no_such_file.json): dataset file not found: no_such_file.json

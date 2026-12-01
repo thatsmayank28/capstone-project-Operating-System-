@@ -1,0 +1,6 @@
+Algorithm,AvgWaiting,AvgTurnaround,AvgResponse,ContextSwitches,CPUUtil%
+FCFS,8.20,13.00,8.20,4,100.0
+SJF,5.60,10.40,5.60,4,100.0
+SRTF,5.20,10.00,4.20,5,100.0
+RR(q=4),10.80,15.60,5.40,7,100.0
+Priority,5.80,10.60,5.80,4,100.0
